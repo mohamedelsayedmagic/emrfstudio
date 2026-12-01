@@ -2,13 +2,33 @@
 
 const showcaseVideos = [
     {
+        title: 'SAAM Event — محاضرة Juvelook & Lenisna',
+        description: 'فيديو ترويجي لمحاضرة Juvelook & Lenisna ضمن فعاليات مؤتمر SAAM للطب التجميلي.',
+        youtubeId: 'QS9gQJe24rg',
+        category: 'events',
+        subcategory: 'saam_event',
+        subcategoryLabel: 'SAAM Event',
+        tags: ['events', 'فعاليات', 'مؤتمرات', 'saam', 'saam event', 'juvelook', 'lenisna', 'leninsa', 'pdlla', 'aesthetic', 'lecture', 'shorts']
+    },
+    {
+        title: 'Juvelook & Lenisna — SAAM Event',
+        description: 'فيديو بصري إبداعي لإبراز منتجي Juvelook وLenisna بتقنية PDLLA + HA ضمن فعاليات SAAM Event.',
+        youtubeId: 'tWCSmExUpl8',
+        category: 'events',
+        subcategory: 'saam_event',
+        subcategoryLabel: 'SAAM Event',
+        tags: ['events', 'فعاليات', 'مؤتمرات', 'saam', 'saam event', 'juvelook', 'lenisna', 'leninsa', 'pdlla', 'ha', 'aesthetic', 'shorts']
+    },
+    {
         title: 'Derma Art - تهنئة اليوم الوطني السعودي',
         description: 'فيديو تهنئة من Derma Art بمناسبة اليوم الوطني السعودي.',
         driveId: '1jli9T54fg04zkZDR91Jrz71v2-LCVE5I',
         src: 'assets/videos/saudi-national-day/derma-art-greeting.mp4',
         poster: 'assets/img/video-posters/saudi-national-day/derma-art-greeting.webp',
-        category: 'saudi_national_day',
-        tags: ['derma art', 'saudi national day', 'اليوم الوطني السعودي', 'تهنئة']
+        category: 'events',
+        subcategory: 'saudi_national_day',
+        subcategoryLabel: 'اليوم الوطني السعودي',
+        tags: ['events', 'فعاليات', 'مناسبات', 'derma art', 'saudi national day', 'اليوم الوطني السعودي', 'تهنئة']
     },
     {
         title: 'Derma Art - اليوم الوطني السعودي 2',
@@ -16,8 +36,10 @@ const showcaseVideos = [
         driveId: '1iuRi_Cp0l8To1jfYVDAacw48oI95vfvF',
         src: 'assets/videos/saudi-national-day/derma-art-national-day-2.mp4',
         poster: 'assets/img/video-posters/saudi-national-day/derma-art-national-day-2.webp',
-        category: 'saudi_national_day',
-        tags: ['derma art', 'saudi national day', 'اليوم الوطني السعودي', 'احتفال']
+        category: 'events',
+        subcategory: 'saudi_national_day',
+        subcategoryLabel: 'اليوم الوطني السعودي',
+        tags: ['events', 'فعاليات', 'مناسبات', 'derma art', 'saudi national day', 'اليوم الوطني السعودي', 'احتفال']
     },
     {
         title: 'اليوم الوطني السعودي - AI',
@@ -25,8 +47,10 @@ const showcaseVideos = [
         driveId: '1nWdi-4004juI5YtSK5kUtbC5cyNr2l_p',
         src: 'assets/videos/saudi-national-day/national-day-ai.mp4',
         poster: 'assets/img/video-posters/saudi-national-day/national-day-ai.webp',
-        category: 'saudi_national_day',
-        tags: ['ai', 'saudi national day', 'اليوم الوطني السعودي', 'ذكاء اصطناعي']
+        category: 'events',
+        subcategory: 'saudi_national_day',
+        subcategoryLabel: 'اليوم الوطني السعودي',
+        tags: ['events', 'فعاليات', 'مناسبات', 'ai', 'saudi national day', 'اليوم الوطني السعودي', 'ذكاء اصطناعي']
     },
     {
         title: 'د. بشار - اليوم الوطني السعودي',
@@ -34,8 +58,10 @@ const showcaseVideos = [
         driveId: '1q_eneHitmlWpzv48--CnpRLT_EQn8J-t',
         src: 'assets/videos/saudi-national-day/dr-bashar-national-day.mp4',
         poster: 'assets/img/video-posters/saudi-national-day/dr-bashar-national-day.webp',
-        category: 'saudi_national_day',
-        tags: ['دكتور بشار', 'saudi national day', 'اليوم الوطني السعودي', 'احتفال']
+        category: 'events',
+        subcategory: 'saudi_national_day',
+        subcategoryLabel: 'اليوم الوطني السعودي',
+        tags: ['events', 'فعاليات', 'مناسبات', 'دكتور بشار', 'saudi national day', 'اليوم الوطني السعودي', 'احتفال']
     },
     {
         title: 'بروز - تهنئة اليوم الوطني السعودي',
@@ -43,8 +69,10 @@ const showcaseVideos = [
         driveId: '1hhp9wBiBuzR6tt-UAxieqo2yyoBdyTDg',
         src: 'assets/videos/saudi-national-day/barooz-greeting.mp4',
         poster: 'assets/img/video-posters/saudi-national-day/barooz-greeting.webp',
-        category: 'saudi_national_day',
-        tags: ['بروز', 'saudi national day', 'اليوم الوطني السعودي', 'تهنئة']
+        category: 'events',
+        subcategory: 'saudi_national_day',
+        subcategoryLabel: 'اليوم الوطني السعودي',
+        tags: ['events', 'فعاليات', 'مناسبات', 'بروز', 'saudi national day', 'اليوم الوطني السعودي', 'تهنئة']
     },
     {
         title: 'بروز - تهنئة اليوم الوطني السعودي 2',
@@ -52,8 +80,10 @@ const showcaseVideos = [
         driveId: '1u54D5jemBGkPslPJl4N9Grsz58_mz-Rq',
         src: 'assets/videos/saudi-national-day/barooz-greeting-2.mp4',
         poster: 'assets/img/video-posters/saudi-national-day/barooz-greeting-2.webp',
-        category: 'saudi_national_day',
-        tags: ['بروز', 'saudi national day', 'اليوم الوطني السعودي', 'تهنئة']
+        category: 'events',
+        subcategory: 'saudi_national_day',
+        subcategoryLabel: 'اليوم الوطني السعودي',
+        tags: ['events', 'فعاليات', 'مناسبات', 'بروز', 'saudi national day', 'اليوم الوطني السعودي', 'تهنئة']
     },
     {
         title: 'إعلان مطعم - ستايل كرييتف',
@@ -187,6 +217,34 @@ const showcaseVideos = [
         youtubeId: 'KO_jBUdIyCk',
         category: 'lawyers_creators',
         tags: ['lawyer', 'legal', 'theft', 'awareness', 'shorts']
+    },
+    {
+        title: 'Derma Art — Monaco Cocktail',
+        description: 'فيديو طبي تجميلي لعيادات Derma Art يبرز تقنية Monaco Cocktail لنضارة البشرة بمونتاج ومؤثرات قبل وبعد.',
+        youtubeId: '7f44hIhU8IU',
+        category: 'medical',
+        tags: ['medical', 'derma art', 'monaco cocktail', 'cosmetic', 'dermatology', 'skin', 'تجميل', 'جلدية', 'نضارة', 'shorts']
+    },
+    {
+        title: 'Derma Art — Monaco Cocktail 2',
+        description: 'فيديو طبي لعيادات Derma Art تشرح فيه الدكتورة جلسة Monaco Cocktail ونتائجها بأسلوب مبسط.',
+        youtubeId: '2-oGsUlMrds',
+        category: 'medical',
+        tags: ['medical', 'derma art', 'monaco cocktail', 'doctor', 'cosmetic', 'dermatology', 'تجميل', 'جلدية', 'shorts']
+    },
+    {
+        title: 'Derma Art — حقن البوتوكس لفروة الرأس',
+        description: 'فيديو طبي قصير لعيادات Derma Art يوضح فوائد حقن البوتوكس لفروة الرأس بأسلوب بصري جذاب.',
+        youtubeId: 'HcikwOauyac',
+        category: 'medical',
+        tags: ['medical', 'derma art', 'botox', 'scalp', 'بوتوكس', 'فروة الرأس', 'doctor', 'cosmetic', 'dermatology', 'shorts']
+    },
+    {
+        title: 'Derma Art — Power Lifting Technique',
+        description: 'فيديو طبي تجميلي لعيادات Derma Art يستعرض تقنية Power Lifting Technique لشد الوجه وإبراز الجمال الطبيعي.',
+        youtubeId: 'jLwdxddCyh0',
+        category: 'medical',
+        tags: ['medical', 'derma art', 'power lifting', 'lifting', 'شد الوجه', 'doctor', 'cosmetic', 'dermatology', 'shorts']
     },
     {
         title: 'Bloom',
@@ -417,11 +475,18 @@ const VIDEO_CATEGORY_RULES = [
             text.includes('أسنان')
     },
     {
-        key: 'saudi_national_day',
-        label: 'اليوم الوطني السعودي',
+        key: 'events',
+        label: 'Events',
         showWhenEmpty: true,
-        emptyText: 'سيتم إضافة أعمال اليوم الوطني السعودي هنا قريبًا.',
+        emptyText: 'سيتم إضافة أعمال Events هنا قريبًا.',
         matches: (text) =>
+            /\bevents?\b/.test(text) ||
+            text.includes('فعالية') ||
+            text.includes('فعاليات') ||
+            text.includes('مؤتمر') ||
+            text.includes('مؤتمرات') ||
+            text.includes('مناسبة') ||
+            text.includes('مناسبات') ||
             text.includes('saudi national day') ||
             text.includes('اليوم الوطني السعودي') ||
             text.includes('اليوم الوطنى السعودى')
@@ -492,6 +557,14 @@ const VIDEO_CATEGORY_RULES = [
 const FALLBACK_VIDEO_CATEGORY = {
     key: 'other',
     label: 'مشاريع متنوعة'
+};
+
+const CATEGORY_ALIASES = {
+    saudi_national_day: {
+        category: 'events',
+        subcategory: 'saudi_national_day',
+        subcategoryLabel: 'اليوم الوطني السعودي'
+    }
 };
 
 const GALLERY_PAGE_SIZE = 6;
@@ -979,16 +1052,65 @@ function buildVideoSearchText(item) {
     if (item.category) {
         parts.push(item.category);
     }
+    const sub = getVideoSubcategory(item);
+    if (sub) {
+        parts.push(sub.key, sub.label);
+    }
     return normaliseTextForSearch(parts.filter(Boolean).join(' '));
+}
+
+function resolveCategoryAlias(key) {
+    if (!key) {
+        return null;
+    }
+    return CATEGORY_ALIASES[key] || null;
+}
+
+function getVideoSubcategory(item) {
+    if (item.subcategory) {
+        return {
+            key: item.subcategory,
+            label: item.subcategoryLabel || item.subcategory
+        };
+    }
+    const alias = resolveCategoryAlias(item.category);
+    if (alias?.subcategory) {
+        return {
+            key: alias.subcategory,
+            label: alias.subcategoryLabel || alias.subcategory
+        };
+    }
+    return null;
+}
+
+function buildGroupSubcategories(items) {
+    const buckets = new Map();
+    items.forEach((item) => {
+        const sub = getVideoSubcategory(item);
+        if (!sub) {
+            return;
+        }
+        if (!buckets.has(sub.key)) {
+            buckets.set(sub.key, {
+                key: sub.key,
+                label: sub.label,
+                items: []
+            });
+        }
+        buckets.get(sub.key).items.push(item);
+    });
+    return Array.from(buckets.values());
 }
 
 function detectVideoCategory(item) {
     if (item.category) {
-        const explicit = VIDEO_CATEGORY_RULES.find((rule) => rule.key === item.category);
+        const alias = resolveCategoryAlias(item.category);
+        const categoryKey = alias ? alias.category : item.category;
+        const explicit = VIDEO_CATEGORY_RULES.find((rule) => rule.key === categoryKey);
         if (explicit) {
             return explicit.key;
         }
-        if (item.category === FALLBACK_VIDEO_CATEGORY.key) {
+        if (categoryKey === FALLBACK_VIDEO_CATEGORY.key) {
             return FALLBACK_VIDEO_CATEGORY.key;
         }
     }
@@ -1040,11 +1162,19 @@ function renderVideoGallery() {
     }
 
     const urlParams = new URLSearchParams(window.location.search);
-    const requestedCategory = urlParams.get('category');
+    const requestedCategoryRaw = urlParams.get('category');
+    const requestedAlias = resolveCategoryAlias(requestedCategoryRaw);
+    const requestedCategory = requestedAlias ? requestedAlias.category : requestedCategoryRaw;
+    const requestedSubcategory = urlParams.get('subcategory') || urlParams.get('event') || requestedAlias?.subcategory || 'all';
     let activeKey =
         requestedCategory && groups.some((g) => g.key === requestedCategory)
             ? requestedCategory
             : groups[0].key;
+    const initialGroup = groups.find((g) => g.key === activeKey);
+    let activeSubcategory =
+        requestedSubcategory !== 'all' && initialGroup?.subcategories.some((sub) => sub.key === requestedSubcategory)
+            ? requestedSubcategory
+            : 'all';
     let visibleCount = GALLERY_PAGE_SIZE;
     let searchQuery = '';
 
@@ -1064,7 +1194,7 @@ function renderVideoGallery() {
     const searchInput = document.createElement('input');
     searchInput.className = 'media-search__input';
     searchInput.type = 'search';
-    searchInput.placeholder = 'ابحث (مثل: AI، موشن، أسنان، عقارات…)';
+    searchInput.placeholder = 'ابحث (مثل: Events، AI، موشن، أسنان، عقارات…)';
     searchInput.setAttribute('aria-label', 'ابحث في معرض الأعمال');
 
     searchWrap.appendChild(searchInput);
@@ -1078,6 +1208,12 @@ function renderVideoGallery() {
     const heading = document.createElement('h3');
     heading.className = 'media-gallery__active-title';
 
+    const subfilters = document.createElement('div');
+    subfilters.className = 'media-subfilters';
+    subfilters.setAttribute('role', 'group');
+    subfilters.setAttribute('aria-label', 'تصفية فرعية داخل القسم');
+    subfilters.hidden = true;
+
     const grid = document.createElement('div');
     grid.className = 'media-grid';
     grid.id = 'portfolio-grid';
@@ -1090,11 +1226,19 @@ function renderVideoGallery() {
 
     const filterButtons = new Map();
 
-    const selectCategory = (key, scrollToShowcase = false) => {
-        if (!groups.some((g) => g.key === key)) {
+    const selectCategory = (key, scrollToShowcase = false, subcategory = 'all') => {
+        const alias = resolveCategoryAlias(key);
+        const resolvedKey = alias ? alias.category : key;
+        const resolvedSub = subcategory !== 'all' ? subcategory : alias?.subcategory || 'all';
+        const targetGroup = groups.find((g) => g.key === resolvedKey);
+        if (!targetGroup) {
             return;
         }
-        activeKey = key;
+        activeKey = resolvedKey;
+        activeSubcategory =
+            resolvedSub !== 'all' && targetGroup.subcategories.some((sub) => sub.key === resolvedSub)
+                ? resolvedSub
+                : 'all';
         searchQuery = '';
         searchInput.value = '';
         visibleCount = GALLERY_PAGE_SIZE;
@@ -1113,7 +1257,7 @@ function renderVideoGallery() {
         button.setAttribute('aria-controls', grid.id);
         button.setAttribute('aria-pressed', String(group.key === activeKey));
         button.addEventListener('click', () => {
-            if (activeKey === group.key && !searchQuery) {
+            if (activeKey === group.key && !searchQuery && activeSubcategory === 'all') {
                 return;
             }
             selectCategory(group.key, false);
@@ -1149,19 +1293,68 @@ function renderVideoGallery() {
     });
 
     toolbar.append(filters, controlsRow);
-    gallery.append(toolbar, heading, grid, loadMore);
+    gallery.append(toolbar, heading, subfilters, grid, loadMore);
     paintGallery();
+
+    function renderSubfilters(group) {
+        if (searchQuery || !group.subcategories.length) {
+            subfilters.hidden = true;
+            subfilters.replaceChildren();
+            return;
+        }
+
+        const fragment = document.createDocumentFragment();
+        const options = [
+            { key: 'all', label: 'الكل', count: group.items.length },
+            ...group.subcategories.map((sub) => ({
+                key: sub.key,
+                label: sub.label,
+                count: sub.items.length
+            }))
+        ];
+
+        options.forEach((option) => {
+            const button = document.createElement('button');
+            button.className = 'media-subfilter';
+            button.type = 'button';
+            button.textContent = `${option.label} (${option.count})`;
+            button.setAttribute('aria-controls', grid.id);
+            button.setAttribute('aria-pressed', String(option.key === activeSubcategory));
+            button.addEventListener('click', () => {
+                if (activeSubcategory === option.key) {
+                    return;
+                }
+                activeSubcategory = option.key;
+                visibleCount = GALLERY_PAGE_SIZE;
+                paintGallery();
+            });
+            fragment.appendChild(button);
+        });
+
+        subfilters.replaceChildren(fragment);
+        subfilters.hidden = false;
+    }
 
     function paintGallery(append = false) {
         const group = groups.find((entry) => entry.key === activeKey) || groups[0];
+        const activeSub =
+            !searchQuery && activeSubcategory !== 'all'
+                ? group.subcategories.find((entry) => entry.key === activeSubcategory) || null
+                : null;
+        if (!activeSub) {
+            activeSubcategory = 'all';
+        }
         const sourceItems = searchQuery
             ? showcaseVideos.filter((item) => buildVideoSearchText(item).includes(searchQuery))
-            : group.items;
+            : activeSub
+                ? activeSub.items
+                : group.items;
         const items = sourceItems.slice(0, visibleCount);
         const previousCount = append ? grid.children.length : 0;
         const restoreFocus = append && document.activeElement === loadMore;
 
         if (!append) {
+            renderSubfilters(group);
             grid.querySelectorAll('img').forEach((poster) => {
                 galleryPosterObserver?.unobserve(poster);
                 galleryPosterSources.delete(poster);
@@ -1174,7 +1367,11 @@ function renderVideoGallery() {
             grid.replaceChildren();
         }
 
-        heading.textContent = searchQuery ? `نتائج البحث: «${searchInput.value.trim()}»` : group.label;
+        heading.textContent = searchQuery
+            ? `نتائج البحث: «${searchInput.value.trim()}»`
+            : activeSub
+                ? `${group.label} · ${activeSub.label}`
+                : group.label;
         if (items.length) {
             grid.append(...items.slice(previousCount).map((item) => createMediaCard(item)));
             status.textContent = `عرض ${items.length} من ${sourceItems.length} أعمال`;
@@ -1182,7 +1379,7 @@ function renderVideoGallery() {
             const emptyState = document.createElement('p');
             emptyState.className = 'media-group__empty';
             emptyState.textContent = searchQuery
-                ? 'لا توجد أعمال مطابقة لبحثك. جرّب كلمة أخرى مثل: AI، موشن، أسنان، عقارات.'
+                ? 'لا توجد أعمال مطابقة لبحثك. جرّب كلمة أخرى مثل: Events، AI، موشن، أسنان، عقارات.'
                 : group.emptyText || 'سيتم إضافة أعمال جديدة هنا قريبًا.';
             grid.replaceChildren(emptyState);
             status.textContent = 'لا توجد أعمال مطابقة';
@@ -1214,7 +1411,7 @@ function buildGalleryGroups() {
 
     const categoryOrder = [
         'medical',
-        'saudi_national_day',
+        'events',
         'cinematic',
         'youtube_long',
         'lawyers_creators',
@@ -1230,6 +1427,7 @@ function buildGalleryGroups() {
                 key,
                 label: getVideoCategoryLabel(key),
                 items,
+                subcategories: buildGroupSubcategories(items),
                 emptyText: rule?.emptyText || '',
                 showWhenEmpty: Boolean(rule?.showWhenEmpty)
             };
@@ -1240,6 +1438,7 @@ function buildGalleryGroups() {
         key: 'all',
         label: 'كل الأعمال',
         items: [...showcaseVideos],
+        subcategories: [],
         emptyText: '',
         showWhenEmpty: false
     });
@@ -1374,6 +1573,9 @@ function createYoutubeFacade(item) {
     shade.className = 'lite-youtube__shade';
     shade.setAttribute('aria-hidden', 'true');
 
+    const sub = getVideoSubcategory(item);
+    const contextText = item.contextLabel || sub?.label || '';
+
     const play = document.createElement('span');
     play.className = 'lite-youtube__play';
     play.setAttribute('aria-hidden', 'true');
@@ -1382,7 +1584,14 @@ function createYoutubeFacade(item) {
     label.className = 'lite-youtube__label';
     label.textContent = 'تشغيل الفيديو';
 
-    button.append(poster, shade, play, label);
+    if (contextText) {
+        const context = document.createElement('span');
+        context.className = 'lite-drive__context';
+        context.textContent = contextText;
+        button.append(poster, shade, context, play, label);
+    } else {
+        button.append(poster, shade, play, label);
+    }
     return button;
 }
 
@@ -1480,9 +1689,8 @@ function createDriveFacade(item) {
     shade.className = 'lite-youtube__shade';
     shade.setAttribute('aria-hidden', 'true');
 
-    const context = document.createElement('span');
-    context.className = 'lite-drive__context';
-    context.textContent = 'اليوم الوطني السعودي';
+    const sub = getVideoSubcategory(item);
+    const contextText = item.contextLabel || sub?.label || getVideoCategoryLabel(detectVideoCategory(item));
 
     const play = document.createElement('span');
     play.className = 'lite-youtube__play';
@@ -1492,7 +1700,14 @@ function createDriveFacade(item) {
     label.className = 'lite-youtube__label';
     label.textContent = 'تشغيل الفيديو';
 
-    button.append(poster, shade, context, play, label);
+    if (contextText) {
+        const context = document.createElement('span');
+        context.className = 'lite-drive__context';
+        context.textContent = contextText;
+        button.append(poster, shade, context, play, label);
+    } else {
+        button.append(poster, shade, play, label);
+    }
     return button;
 }
 
