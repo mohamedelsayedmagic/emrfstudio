@@ -219,6 +219,13 @@ const showcaseVideos = [
         tags: ['lawyer', 'legal', 'theft', 'awareness', 'shorts']
     },
     {
+        title: 'Derma Art — Power Lifting Technique',
+        description: 'فيديو طبي تجميلي لعيادات Derma Art يستعرض تقنية Power Lifting Technique لشد الوجه وإبراز الجمال الطبيعي.',
+        youtubeId: 'jLwdxddCyh0',
+        category: 'medical',
+        tags: ['medical', 'derma art', 'power lifting', 'lifting', 'شد الوجه', 'doctor', 'cosmetic', 'dermatology', 'shorts']
+    },
+    {
         title: 'Derma Art — Monaco Cocktail',
         description: 'فيديو طبي تجميلي لعيادات Derma Art يبرز تقنية Monaco Cocktail لنضارة البشرة بمونتاج ومؤثرات قبل وبعد.',
         youtubeId: '7f44hIhU8IU',
@@ -238,13 +245,6 @@ const showcaseVideos = [
         youtubeId: 'HcikwOauyac',
         category: 'medical',
         tags: ['medical', 'derma art', 'botox', 'scalp', 'بوتوكس', 'فروة الرأس', 'doctor', 'cosmetic', 'dermatology', 'shorts']
-    },
-    {
-        title: 'Derma Art — Power Lifting Technique',
-        description: 'فيديو طبي تجميلي لعيادات Derma Art يستعرض تقنية Power Lifting Technique لشد الوجه وإبراز الجمال الطبيعي.',
-        youtubeId: 'jLwdxddCyh0',
-        category: 'medical',
-        tags: ['medical', 'derma art', 'power lifting', 'lifting', 'شد الوجه', 'doctor', 'cosmetic', 'dermatology', 'shorts']
     },
     {
         title: 'Bloom',
