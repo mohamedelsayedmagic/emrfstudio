@@ -2,6 +2,24 @@
 
 const showcaseVideos = [
     {
+        title: 'سنوية ديرما آرت',
+        description: 'فيديو تغطية احتفالية بمناسبة سنوية عيادات Derma Art بأسلوب بصري وإيقاع جذاب.',
+        youtubeId: 'ruSkAWifHTs',
+        category: 'events',
+        subcategory: 'derma_art_events',
+        subcategoryLabel: 'فعاليات ديرما آرت',
+        tags: ['events', 'فعاليات', 'مناسبات', 'derma art', 'ديرما ارت', 'ديرما آرت', 'سنوية ديرما ارت', 'سنوية', 'anniversary', 'shorts']
+    },
+    {
+        title: 'Derma Art — Full AI',
+        description: 'فيديو احتفالي لعيادات Derma Art مصنوع بالكامل بتقنيات الذكاء الاصطناعي (Full AI).',
+        youtubeId: '_cak7a1hopI',
+        category: 'events',
+        subcategory: 'derma_art_events',
+        subcategoryLabel: 'فعاليات ديرما آرت',
+        tags: ['events', 'فعاليات', 'مناسبات', 'derma art', 'ديرما ارت', 'ديرما آرت', 'ai', 'full ai', 'ذكاء اصطناعي', 'shorts']
+    },
+    {
         title: 'SAAM Event — محاضرة Juvelook & Lenisna',
         description: 'فيديو ترويجي لمحاضرة Juvelook & Lenisna ضمن فعاليات مؤتمر SAAM للطب التجميلي.',
         youtubeId: 'QS9gQJe24rg',
